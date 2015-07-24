@@ -1,14 +1,9 @@
 # Configuration sample
 
-`[connection]`
+    [connection]
+    port = 9090
+    enable_bonjour = 1
 
-`port = 9090`
-
-`enable_bonjour = 1`
-
-
-`[other]`
-
-`enable_instruction_webpage = 1`
-
-`notify_timeout = 5000`
+    [other]
+    enable_instruction_webpage = 1
+    notify_timeout = 5000
